@@ -4,3 +4,8 @@ __pycache__/
 .venv/
 allure-results/
 .DS_Store
+# IDEs and Tools
+.idea/
+.vscode/
+.env
+allure-report/
